@@ -8,6 +8,7 @@ Blaster is an Android application that was designed to run and launch commands f
 * List and browse files on the device for download
 * Download files from device
 * Launch rocket with launch codes for safety
+
 ![](https://github.com/dzungductran/blaster/blob/master/images/Screenshot_20151222-173435.jpg)
 ![](https://github.com/dzungductran/blaster/blob/master/images/Screenshot_20151222-175323.jpg)
 ![](https://github.com/dzungductran/blaster/blob/master/images/Screenshot_20151222-173503.jpg)
